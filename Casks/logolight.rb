@@ -1,6 +1,6 @@
 cask "logolight" do
-  version "1.3.1"
-  sha256 "9e7660c8aac1b71af406ba2b20fa7dc8abf92882bbb1dba07d52666f68f0c96c"
+  version "1.4.0"
+  sha256 "4c628da14ce2382adbf637ecc2fa76f2087bb288d9aa41ad7c27fcd99ffaece8"
 
   url "https://github.com/Ark0N/LogoLight/releases/download/v#{version}/LogoLight-#{version}.zip",
       verified: "github.com/Ark0N/LogoLight/"
